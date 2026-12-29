@@ -63,7 +63,6 @@
     reason = "Cap'n Proto layout arithmetic uses fixed-width fields"
 )]
 
-
 pub mod ast;
 pub mod error;
 pub mod lexer;
